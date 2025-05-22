@@ -54,43 +54,128 @@ BlockRock mira a rivoluzionare l’intersezione tra IoT e blockchain creando una
 
 ## 🏗️ Architettura Tecnica
 
-> _Sezione in arrivo!_
+L'architettura di BlockRock è **modulare** e **scalabile**, progettata per supportare diverse tecnologie e future espansioni.
+
+### 🛠️ Tecnologie Principali
+
+- **Linguaggi di Programmazione:**  
+  - Rust (blockchain e P2P)  
+  - Kotlin (app Android)  
+  - Python (ML e AI)
+- **Blockchain:**  
+  - Rete P2P con consenso Proof of Authority (PoA)
+- **IoT:**  
+  - Smartphone (es. Samsung S9) come nodi, raccolta dati GPS ed energia solare
+- **Frontend:**  
+  - Dashboard web con [Chart.js 4.4.0](https://www.chartjs.org/) e [Tailwind CSS](https://tailwindcss.com/)
+- **Backend:**  
+  - [Rocket 0.5.0 (Rust)](https://rocket.rs/) per gli endpoint API
+- **Networking:**  
+  - [libp2p 0.53.0](https://libp2p.io/) per la comunicazione P2P decentralizzata
+- **Android:**  
+  - [Android NDK r26b](https://developer.android.com/ndk) per il deployment su dispositivi Android
+- **ML/AI:**  
+  - [ClearML](https://clear.ml/) per il tracciamento degli esperimenti e l'addestramento dei modelli
+- **Integrazione Blockchain:**  
+  - Tron (Nile Testnet) tramite [TronGrid REST API](https://nile.trongrid.io)
+
+---
+
+### 🧩 Struttura Modulare
+
+Il progetto è organizzato in diversi moduli chiave:
+
+- **BlockRock Core:**  
+  La blockchain e la rete P2P (Rust)
+- **BlockRock IoT:**  
+  Funzionalità dei nodi IoT (Rust/Kotlin)
+- **LifeForge:**  
+  App Android gamificata (Kotlin)
+- **Neoterra Nexus:**  
+  Strato sociale e narrativo (integrato nei moduli)
+- **Integrazione Tron:**  
+  Premi blockchain e funzionalità cross-chain
+- **Dispositivi Fisici:**  
+  Futura integrazione con dispositivi come myCobot 280 e Meta Quest 3
 
 ---
 
 ## 📊 Stato Attuale
 
-> _Sezione in arrivo!_
+Al **26 aprile 2025**, BlockRock ha raggiunto i seguenti traguardi:
+
+- **Ambiente di Sviluppo:**  
+  Debian 12 su VirtualBox, Rust 1.76+
+- **Deployment Android:**  
+  Funzionante su Samsung S9/S9+/Note9 (Android 13) tramite server Rocket
+- **Funzionalità Core:**  
+  - Hashing SHA-256  
+  - Consenso Proof of Authority (PoA)  
+  - Validazione delle transazioni (es. Alice → Bob: 30.0)  
+  - Backend Rocket con endpoint `/blocks` e `/balances`  
+  - Frontend web con grafici a barre Chart.js per i saldi
+- **Progressi IoT:**  
+  Supporto GPS aggiunto (prototipo), sensori di energia solare in sviluppo
+- **Integrazione Tron:**  
+  In corso—token BRK e dati IoT sulla blockchain Tron (Q3 2025)
+- **Connettività:**  
+  Testata con Starlink per P2P remoto
 
 ---
 
 ## 🗺️ Roadmap
 
-> _Sezione in arrivo!_
+Lo sviluppo di BlockRock è strutturato in traguardi trimestrali:
+
+| Trimestre  | Progresso                                | Stato      |
+|------------|------------------------------------------|------------|
+| Q1 2025    | Validazione transazioni e backend        | ✅ Completato |
+| Q2 2025    | Deployment Android e prototipo GPS       | ✅ Completato |
+| Q2 2025    | Implementazione rete P2P                 | ✅ Completato |
+| Q3 2025    | Integrazione Tron e Raspberry Pi         | 🟡 Pianificato |
+| Q4 2025    | Sensori energia solare e token BRK       | ⏳ Futuro      |
 
 ---
 
 ## 🎭 Ispirazione e Narrazione
 
-> _Sezione in arrivo!_
+BlockRock non è solo un progetto tecnico, ma un'esperienza narrativa ispirata a personaggi epici di anime e videogiochi.  
+Queste ispirazioni plasmano la gamification e le interazioni degli utenti:
+
+- **P (Lies of P):** Rappresenta le scelte morali (verità vs procrastinazione)
+- **Vash (Trigun):** Promuove equilibrio e benessere
+- **Guts (Berserk):** Simbolo di resilienza di fronte alle sfide
+- **Levi ed Eren (Attack on Titan):** Ispirano precisione e decisioni radicali
+- **Sung Jin-Woo (Solo Leveling):** Incarna crescita e progressione
+
+Attraverso lo strato **Neoterra Nexus**, gli utenti intraprendono missioni, fanno scelte e guadagnano premi, contribuendo a una rete decentralizzata e sostenibile.
 
 ---
 
 ## 🤝 Come Contribuire
 
-> _Sezione in arrivo!_
+BlockRock è un progetto guidato dalla community e i contributi sono benvenuti!  
+Ecco come puoi partecipare:
+
+1. **Fork del Repository:**  
+   Crea una copia del progetto.
+2. **Crea un Branch:**  
+   Usa un nome descrittivo (es. `feature-miglioramenti-gps`).
+3. **Commit delle Modifiche:**  
+   Scrivi messaggi di commit chiari.
+4. **Apri una Pull Request:**  
+   Invia le tue modifiche per la revisione.
+
+Per maggiori dettagli, consulta il nostro file [CONTRIBUTING.md](link-al-file-contributing).
 
 ---
 
 ## 📝 Licenza
 
-> _Sezione in arrivo!_
+BlockRock è rilasciato sotto la **Licenza MIT** ([LICENSE.md](LICENSE.md)).  
+Questo progetto è sperimentale e **non raccoglie dati personali**.
 
 ---
 
-> _Modello ottimizzato per Editor.md, GitHub e piattaforme Markdown avanzate.  
-> Per suggerimenti, modifiche o contributi, apri una issue o una pull request!_
+> _Per domande, suggerimenti o segnalazioni, apri una issue su GitHub!_
 
----
-
-**Buona esplorazione nel mondo di BlockRock!** 🚀
