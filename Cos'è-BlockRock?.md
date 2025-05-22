@@ -13,8 +13,6 @@ BlockRock si integra con la blockchain Tron (Nile Testnet) tramite l’API REST 
 - **Focus sulla Sostenibilità:** Server alimentati a energia solare e connettività Starlink.
 - **Gamification & Narrazione:** Ispirato a personaggi come P (Lies of P), Vash (Trigun), Guts (Berserk), Levi ed Eren (Attack on Titan), Sung Jin-Woo (Solo Leveling).
 
----
-
 ## 🌍 Visione e Obiettivi del Progetto
 
 BlockRock mira a rivoluzionare l’intersezione tra IoT e blockchain creando una rete globale e decentralizzata di nodi basati su smartphone.
