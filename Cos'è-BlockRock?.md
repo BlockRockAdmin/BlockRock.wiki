@@ -1,7 +1,3 @@
----
-
-## Cos'è BlockRock?
-
 **BlockRock** è una piattaforma blockchain leggera, sicura e decentralizzata, sviluppata da zero in Rust.  
 Trasforma smartphone di uso comune (es. Samsung S9) in nodi IoT che raccolgono dati reali come GPS ed energia solare.  
 Questi nodi formano una rete peer-to-peer (P2P), contribuendo a un ecosistema sostenibile e guidato dalla community.
