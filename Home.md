@@ -17,21 +17,6 @@ BlockRock è un ambizioso progetto blockchain open-source che trasforma gli smar
 - [Licenza](#licenza)
 
 
-
-## 🌍 Visione e Obiettivi del Progetto
-
-BlockRock mira a rivoluzionare l’intersezione tra IoT e blockchain creando una rete globale e decentralizzata di nodi basati su smartphone.
-
-**Obiettivi:**
-
-- Creare una piattaforma sostenibile e a basso costo dove gli utenti contribuiscono con dati e guadagnano premi.
-- Costruire un ecosistema guidato dalla community con governance decentralizzata.
-- Raggiungere l’interoperabilità cross-chain (es. Tron, Ethereum, Polygon).
-- Espandere le capacità IoT (es. sensori per temperatura e qualità dell’aria).
-- Offrire un’esperienza narrativa in cui gli utenti sono “Forgiatori del Destino”, guidati da personaggi epici attraverso missioni gamificate.
-
----
-
 ## 🏗️ Architettura Tecnica
 
 L'architettura di BlockRock è **modulare** e **scalabile**, progettata per supportare diverse tecnologie e future espansioni.
