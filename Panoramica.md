@@ -19,7 +19,7 @@ BlockRock è un ambizioso progetto blockchain open-source che trasforma gli smar
 
 ---
 
-## 🪨 Cos'è BlockRock?
+## Cos'è BlockRock?
 
 **BlockRock** è una piattaforma blockchain leggera, sicura e decentralizzata, sviluppata da zero in Rust.  
 Trasforma smartphone di uso comune (es. Samsung S9) in nodi IoT che raccolgono dati reali come GPS ed energia solare.  
