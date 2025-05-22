@@ -3,9 +3,21 @@
 Questa pagina offre una panoramica approfondita del progetto **BlockRock**: obiettivi, architettura tecnica, stato attuale e come puoi contribuire.  
 BlockRock è un ambizioso progetto blockchain open-source che trasforma gli smartphone in nodi IoT, si integra con la blockchain Tron e punta all’interoperabilità cross-chain, il tutto ispirato da epiche narrazioni e elementi di gamification.
 
+#🗺️ Roadmap
+
+Lo sviluppo di BlockRock è strutturato in traguardi trimestrali:
+
+| Trimestre  | Progresso                                | Stato      |
+|------------|------------------------------------------|------------|
+| Q1 2025    | Validazione transazioni e backend        | ✅ Completato |
+| Q2 2025    | Deployment Android e prototipo GPS       | ✅ Completato |
+| Q2 2025    | Implementazione rete P2P                 | ✅ Completato |
+| Q3 2025    | Integrazione Tron e Raspberry Pi         | 🟡 Pianificato |
+| Q4 2025    | Sensori energia solare e token BRK       | ⏳ Futuro      |
+
 ---
 
-🎭 Ispirazione e Narrazione
+#🎭 Ispirazione e Narrazione
 
 BlockRock non è solo un progetto tecnico, ma un'esperienza narrativa ispirata a personaggi epici di anime e videogiochi.  
 Queste ispirazioni plasmano la gamification e le interazioni degli utenti:
@@ -19,18 +31,4 @@ Queste ispirazioni plasmano la gamification e le interazioni degli utenti:
 Attraverso lo strato **Neoterra Nexus**, gli utenti intraprendono missioni, fanno scelte e guadagnano premi, contribuendo a una rete decentralizzata e sostenibile.
 
 ---
-
-🗺️ Roadmap
-
-Lo sviluppo di BlockRock è strutturato in traguardi trimestrali:
-
-| Trimestre  | Progresso                                | Stato      |
-|------------|------------------------------------------|------------|
-| Q1 2025    | Validazione transazioni e backend        | ✅ Completato |
-| Q2 2025    | Deployment Android e prototipo GPS       | ✅ Completato |
-| Q2 2025    | Implementazione rete P2P                 | ✅ Completato |
-| Q3 2025    | Integrazione Tron e Raspberry Pi         | 🟡 Pianificato |
-| Q4 2025    | Sensori energia solare e token BRK       | ⏳ Futuro      |
-
-
 
