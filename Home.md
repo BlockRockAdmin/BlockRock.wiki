@@ -3,7 +3,7 @@
 Questa pagina offre una panoramica approfondita del progetto **BlockRock**: obiettivi, architettura tecnica, stato attuale e come puoi contribuire.  
 BlockRock è un ambizioso progetto blockchain open-source che trasforma gli smartphone in nodi IoT, si integra con la blockchain Tron e punta all’interoperabilità cross-chain, il tutto ispirato da epiche narrazioni e elementi di gamification.
 
-#🗺️ Roadmap
+# 🗺️ Roadmap
 
 Lo sviluppo di BlockRock è strutturato in traguardi trimestrali:
 
@@ -17,7 +17,7 @@ Lo sviluppo di BlockRock è strutturato in traguardi trimestrali:
 
 ---
 
-#🎭 Ispirazione e Narrazione
+# 🎭 Ispirazione e Narrazione
 
 BlockRock non è solo un progetto tecnico, ma un'esperienza narrativa ispirata a personaggi epici di anime e videogiochi.  
 Queste ispirazioni plasmano la gamification e le interazioni degli utenti:
