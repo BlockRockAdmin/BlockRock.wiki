@@ -31,4 +31,4 @@ Queste ispirazioni plasmano la gamification e le interazioni degli utenti:
 Attraverso lo strato **Neoterra Nexus**, gli utenti intraprendono missioni, fanno scelte e guadagnano premi, contribuendo a una rete decentralizzata e sostenibile.
 
 ---
-
+> _Per domande, suggerimenti o segnalazioni, apri una issue su GitHub!_
