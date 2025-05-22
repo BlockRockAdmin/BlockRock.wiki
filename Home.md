@@ -32,30 +32,5 @@ Lo sviluppo di BlockRock è strutturato in traguardi trimestrali:
 | Q3 2025    | Integrazione Tron e Raspberry Pi         | 🟡 Pianificato |
 | Q4 2025    | Sensori energia solare e token BRK       | ⏳ Futuro      |
 
-# 🤝 Come Contribuire
 
-BlockRock è un progetto guidato dalla community e i contributi sono benvenuti!  
-Ecco come puoi partecipare:
-
-1. **Fork del Repository:**  
-   Crea una copia del progetto.
-2. **Crea un Branch:**  
-   Usa un nome descrittivo (es. `feature-miglioramenti-gps`).
-3. **Commit delle Modifiche:**  
-   Scrivi messaggi di commit chiari.
-4. **Apri una Pull Request:**  
-   Invia le tue modifiche per la revisione.
-
-Per maggiori dettagli, consulta il nostro file [CONTRIBUTING.md](link-al-file-contributing).
-
----
-
-## 📝 Licenza
-
-BlockRock è rilasciato sotto la **Licenza MIT** ([LICENSE.md](LICENSE.md)).  
-Questo progetto è sperimentale e **non raccoglie dati personali**.
-
----
-
-> _Per domande, suggerimenti o segnalazioni, apri una issue su GitHub!_
 
