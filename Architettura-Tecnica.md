@@ -25,13 +25,13 @@ L'architettura di BlockRock è **modulare** e **scalabile**, progettata per supp
 
 # 🧩 Struttura Modulare
 
-Il progetto è organizzato in diversi moduli chiave:
 ---
 # PROTOTIPO:
 ### Zion Core - Prototipo Iniziale
 - **Data**: 24 Maggio 2025
 - **Stato**: Configurato ambiente con Nano (evidenziazione sintassi Rust), GDB per debug, e Cargo con dipendenze (Rocket 0.5.0-rc.2, libp2p 0.53.0, tonic 0.8, prometheus 0.13). Risolto errore push con chiave SSH ED25519. Aggiunto Zion Core come sottocartella separata nel branch zion-core-prototype. Blockrock-core non modificato.
 ---
+Il progetto è organizzato in diversi moduli chiave:
 
 - **BlockRock Core:**  
   La blockchain e la rete P2P (Rust)
