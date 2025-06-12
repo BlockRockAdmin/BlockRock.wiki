@@ -8,4 +8,4 @@ BlockRock è guidato dalla community e **i contributi sono benvenuti** (ma prefe
 5. Consulta il file [CONTRIBUTING.md](./CONTRIBUTING.md) per dettagli.
 
 **Per supportare lo sviluppo:**  
-[![GitHub Sponsors](https://img.shields.io/badge/sponsor-BlockRockAdmin-ff69b4?logo=githubsponsors)](https://github.com/sponsors/BlockRockAdmin/dashboard)
+[![GitHub Sponsors](https://img.shields.io/badge/sponsor-BlockRockAdmin-ff69b4?logo=githubsponsors)](https://github.com/sponsors/BlockRockAdmin)
