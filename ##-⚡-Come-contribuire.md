@@ -1,5 +1,3 @@
-## ⚡ Come contribuire
-
 BlockRock è guidato dalla community e **i contributi sono benvenuti** (ma preferiamo le donazioni! [💸](https://github.com/sponsors/BlockRockAdmin/dashboard)).
 
 **Per contribuire:**
