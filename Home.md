@@ -7,8 +7,6 @@ BlockRock è un ambizioso progetto blockchain open-source che trasforma gli smar
 
 Lo sviluppo di BlockRock è strutturato in traguardi:
 
-## 🗺️ Roadmap
-
 | Trimestre | Progresso                         | Stato         |
 |-----------|-----------------------------------|--------------|
 | Q1 2025   | Validazione transazioni, backend  | ✅ Completato |
