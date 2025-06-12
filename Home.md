@@ -5,15 +5,16 @@ BlockRock è un ambizioso progetto blockchain open-source che trasforma gli smar
 
 # 🗺️ Roadmap
 
-Lo sviluppo di BlockRock è strutturato in traguardi trimestrali:
+Lo sviluppo di BlockRock è strutturato in traguardi:
 
-| Trimestre  | Progresso                                | Stato      |
-|------------|------------------------------------------|------------|
-| Q1 2025    | Validazione transazioni e backend        | ✅ Completato |
-| Q2 2025    | Deployment Android e prototipo GPS       | ✅ Completato |
-| Q2 2025    | Implementazione rete P2P                 | ✅ Completato |
-| Q3 2025    | Integrazione Tron e Raspberry Pi         | 🟡 Pianificato |
-| Q4 2025    | Sensori energia solare e token BRK       | ⏳ Futuro      |
+## 🗺️ Roadmap
+
+| Trimestre | Progresso                         | Stato         |
+|-----------|-----------------------------------|--------------|
+| Q1 2025   | Validazione transazioni, backend  | ✅ Completato |
+| Q2 2025   | Prototipo Android, GPS, P2P       | ✅ Completato |
+| Q3 2025   | Integrazione Tron, Raspberry Pi   | 🟡 Pianificato|
+| Q4 2025   | Sensori solari, token BRK         | ⏳ Futuro     |
 
 ---
 
