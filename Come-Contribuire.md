@@ -1,13 +1,13 @@
-BlockRock è un progetto guidato dalla community e i contributi sono benvenuti!  
-Ecco come puoi partecipare:
+## ⚡ Come contribuire
 
-1. **Fork del Repository:**  
-Crea una copia del progetto.
-2. **Crea un Branch:**  
-Usa un nome descrittivo (es. `feature-miglioramenti-gps`).
-3. **Commit delle Modifiche:**  
-Scrivi messaggi di commit chiari.
-4. **Apri una Pull Request:**  
-Invia le tue modifiche per la revisione.
+BlockRock è guidato dalla community e **i contributi sono benvenuti** (ma preferiamo le donazioni! [💸](https://github.com/sponsors/BlockRockAdmin/dashboard)).
 
-Per maggiori dettagli, consulta il nostro file [CONTRIBUTING.md](https://github.com/BlockRockAdmin/BlockRock/blob/main/CONTRIBUTING.md).
+**Per contribuire:**
+1. Fai un fork del repository.
+2. Crea un branch descrittivo (es. `feature-miglioramenti-gps`).
+3. Committa con messaggi chiari.
+4. Apri una Pull Request.
+5. Consulta il file [CONTRIBUTING.md](./CONTRIBUTING.md) per dettagli.
+
+**Per supportare lo sviluppo:**  
+[![GitHub Sponsors](https://img.shields.io/badge/sponsor-BlockRockAdmin-ff69b4?logo=githubsponsors)](https://github.com/sponsors/BlockRockAdmin/dashboard)
