@@ -1,5 +1,3 @@
-# BlockRock – Architettura Tecnica
-
 BlockRock è un ecosistema blockchain open-source, modulare e scalabile, progettato per unire tecnologie avanzate: blockchain P2P, IoT su smartphone, machine learning, gamification e interoperabilità cross-chain. L’infrastruttura è orchestrata da Zion, che coordina moduli come LifeForge (app Android), IoT, ML/AI e dispositivi fisici (myCobot 280, Meta Quest 3).
 
 ---
