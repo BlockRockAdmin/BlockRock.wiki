@@ -30,6 +30,7 @@ Queste ispirazioni plasmano la gamification e le interazioni degli utenti:
 Attraverso lo strato **Neoterra Nexus**, gli utenti intraprendono missioni, fanno scelte e guadagnano premi, contribuendo a una rete decentralizzata e sostenibile.
 
 ---
+# 🎭 Cos'è BlockRock?
 
 **BlockRock** è una piattaforma blockchain leggera, sicura e decentralizzata, sviluppata da zero in Rust.  
 Trasforma smartphone di uso comune (es. Samsung S9) in nodi IoT che raccolgono dati reali come GPS ed energia solare.  
