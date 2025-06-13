@@ -16,20 +16,6 @@ Lo sviluppo di BlockRock è strutturato in traguardi:
 
 ---
 
-# 🎭 Ispirazione e Narrazione
-
-BlockRock non è solo un progetto tecnico, ma un'esperienza narrativa ispirata a personaggi epici di anime e videogiochi.  
-Queste ispirazioni plasmano la gamification e le interazioni degli utenti:
-
-- **P (Lies of P):** Rappresenta le scelte morali (verità vs procrastinazione)
-- **Vash (Trigun):** Promuove equilibrio e benessere
-- **Guts (Berserk):** Simbolo di resilienza di fronte alle sfide
-- **Levi ed Eren (Attack on Titan):** Ispirano precisione e decisioni radicali
-- **Sung Jin-Woo (Solo Leveling):** Incarna crescita e progressione
-
-Attraverso lo strato **Neoterra Nexus**, gli utenti intraprendono missioni, fanno scelte e guadagnano premi, contribuendo a una rete decentralizzata e sostenibile.
-
----
 # ⚡ Cos'è BlockRock?
 
 **BlockRock** è una piattaforma blockchain leggera, sicura e decentralizzata, sviluppata da zero in Rust.  
@@ -58,6 +44,21 @@ BlockRock mira a rivoluzionare l’intersezione tra IoT e blockchain creando una
 - Raggiungere l’interoperabilità cross-chain (es. Tron, Ethereum, Polygon).
 - Espandere le capacità IoT (es. sensori per temperatura e qualità dell’aria).
 - Offrire un’esperienza narrativa in cui gli utenti sono “Forgiatori del Destino”, guidati da personaggi epici attraverso missioni gamificate.
+
+---
+
+# 🎭 Ispirazione e Narrazione
+
+BlockRock non è solo un progetto tecnico, ma un'esperienza narrativa ispirata a personaggi epici di anime e videogiochi.  
+Queste ispirazioni plasmano la gamification e le interazioni degli utenti:
+
+- **P (Lies of P):** Rappresenta le scelte morali (verità vs procrastinazione)
+- **Vash (Trigun):** Promuove equilibrio e benessere
+- **Guts (Berserk):** Simbolo di resilienza di fronte alle sfide
+- **Levi ed Eren (Attack on Titan):** Ispirano precisione e decisioni radicali
+- **Sung Jin-Woo (Solo Leveling):** Incarna crescita e progressione
+
+Attraverso lo strato **Neoterra Nexus**, gli utenti intraprendono missioni, fanno scelte e guadagnano premi, contribuendo a una rete decentralizzata e sostenibile.
 
 ---
 
