@@ -3,26 +3,6 @@
 Questa pagina offre una panoramica approfondita del progetto **BlockRock**: obiettivi, architettura tecnica, stato attuale e come puoi contribuire.  
 BlockRock è un ambizioso progetto blockchain open-source che trasforma gli smartphone in nodi IoT, si integra con la blockchain Tron e punta all’interoperabilità cross-chain, il tutto ispirato da epiche narrazioni e elementi di gamification.
 
-# 📚 BlockRock Wiki
-
-Benvenuto nella documentazione ufficiale di BlockRock!
-
-## Indice rapido
-
-- [Cos'è BlockRock?](#cosè-blockrock)
-- [Roadmap](#-roadmap)
-- [Architettura Tecnica](https://github.com/BlockRockAdmin/BlockRock/wiki/Architettura-Tecnica-%F0%9F%9B%A0%EF%B8%8F)
-- [Come contribuire](https://github.com/BlockRockAdmin/BlockRock/wiki/Come-contribuire-%E2%9A%A1)
-- [Contatti & Community](https://github.com/BlockRockAdmin/BlockRock/wiki/Contatti-&-Community-%F0%9F%93%AC)
-- [Zion Core](https://github.com/BlockRockAdmin/BlockRock/wiki/Zion-Core)
-- [Nexus (Dashboard)](https://github.com/BlockRockAdmin/BlockRock/wiki/Nexus)
-- [LifeForge (App Android)](https://github.com/BlockRockAdmin/BlockRock/wiki/LifeForge)
-- [IoT Nodes](https://github.com/BlockRockAdmin/BlockRock/wiki/IoT)
-- [ML/AI](https://github.com/BlockRockAdmin/BlockRock/wiki/ML)
-- [FAQ](https://github.com/BlockRockAdmin/BlockRock/wiki/FAQ)
-- [Changelog / News](https://github.com/BlockRockAdmin/BlockRock/wiki/Changelog)
-
-
 # 🗺️ Roadmap
 
 Lo sviluppo di BlockRock è strutturato in traguardi:
