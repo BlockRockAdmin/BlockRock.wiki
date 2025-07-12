@@ -1,152 +1,138 @@
-# Blockrock-Core
-blockrock-core è il cuore blockchain del progetto BlockRock: un nodo peer-to-peer scritto in Rust, progettato per essere leggero, sicuro e facilmente estendibile. Gestisce la validazione delle transazioni, il consenso Proof of Authority (PoA), la memorizzazione decentralizzata e l’interazione con altri moduli tramite API.
+# BlockRock-Core
+blockrock-core è il cuore blockchain del progetto BlockRock: un nodo peer-to-peer scritto in Rust, leggero, sicuro ed estendibile. Gestisce la validazione delle transazioni, il consenso Proof of Authority (PoA), la memorizzazione decentralizzata e l’interazione con altri moduli tramite API.
 
----
+Funzionalità principali
 
-## 🚀 Funzionalità principali
+Blockchain P2P: ogni istanza è un nodo della rete distribuita.
 
-- **Blockchain P2P**: ogni istanza è un nodo della rete distribuita.
-- **Consenso Proof of Authority (PoA)**: validazione rapida e sicura delle transazioni.
-- **Storage decentralizzato**: dati e blocchi gestiti localmente, sincronizzati tra nodi.
-- **Hashing SHA-256**: sicurezza crittografica per blocchi e transazioni.
-- **API REST**: endpoint per interagire con la blockchain da altri moduli (es. zion-core, dashboard Nexus).
-- **Estendibilità**: progettato per integrazione cross-chain e nuove funzionalità (es. smart contract, bridge Tron).
+Consenso Proof of Authority (PoA): validazione rapida e sicura delle transazioni.
 
----
+Storage decentralizzato: dati e blocchi gestiti localmente, sincronizzati tra nodi.
 
-## 📝 Installazione
+Hashing SHA-256: sicurezza crittografica per blocchi e transazioni.
 
-### Prerequisiti
+API REST: endpoint per interagire con la blockchain (es. zion-core, dashboard Nexus).
 
-- [Rust 1.76+](https://rustup.rs/)
-- Sistema operativo: Linux, macOS, Windows (consigliato Linux/Debian 12+)
-- (Opzionale) Docker, per esecuzione containerizzata
+Estendibilità: pronto per cross-chain, smart contract, bridge Tron.
 
-### Setup rapido
+Installazione
 
-1. **Clona il repository principale BlockRock**  
-   (o solo la cartella `blockrock-core` se preferisci lavorare standalone)
+Prerequisiti
+
+Rust 1.76+ (https://rustup.rs/)
+
+Linux, macOS o Windows (consigliato Linux/Debian 12+)
+
+(Opzionale) Docker per esecuzione containerizzata
+
+Setup rapido
+
+Clona il repository principale BlockRock
 git clone https://github.com/BlockRockAdmin/BlockRock.git
 cd BlockRock/blockrock-core
 
-text
-
-2. **Compila il nodo blockchain**
+Compila il nodo blockchain
 cargo build --release
 
-text
-
-3. **Avvia il nodo**
+Avvia il nodo
 cargo run --release
 
-text
 Il nodo si connetterà automaticamente alla rete P2P locale (o testnet, se configurata).
 
----
+Configurazione
 
-## ⚙️ Configurazione
+Tutte le impostazioni (porta, storage, chiavi, peer) sono configurabili tramite config.yaml o variabili d’ambiente.
 
-- Tutte le impostazioni principali (porta, path storage, chiavi, peer) sono configurabili tramite file `config.yaml` o variabili d’ambiente.
-- Esempio di variabile d’ambiente per la chiave TronGrid (se usata in bridge):
+Esempio per la chiave TronGrid (se usata in bridge):
 export TRONGRIDAPIKEY=la_tua_api_key
 
-text
+API & Interfacce
 
----
+REST API (porta configurabile, default 8000):
 
-## 📡 API & Interfacce
+/blocks – Elenco dei blocchi
 
-- **REST API** (porta configurabile, default 8000):
-- `/blocks` – Elenco dei blocchi
-- `/balances` – Saldi degli indirizzi
-- `/transaction` – Invia una nuova transazione
-- `/status` – Stato del nodo
+/balances – Saldi degli indirizzi
 
-- **gRPC**: endpoint disponibili per integrazione avanzata (vedi README di zion-core).
+/transaction – Invia una nuova transazione
 
----
+/status – Stato del nodo
 
-## 🛠️ Troubleshooting
+gRPC: endpoint avanzati (vedi README di zion-core).
 
-- **Errore di build su Rocket/libp2p**: assicurati di usare Rust 1.76+ e le versioni indicate in `Cargo.toml`.
-- **Nodo non si connette**: verifica la configurazione dei peer e che le porte siano aperte sul firewall.
-- **Crash su startup**: controlla la presenza del file di configurazione e dei permessi di scrittura nella directory di storage.
+Troubleshooting
 
----
+Errore di build Rocket/libp2p: usa Rust 1.76+ e versioni corrette in Cargo.toml.
 
-# Zion-Core: Orchestratore di BlockRock Hyperion
-![Build Status](https://github.com/BlockRockAdmin/BlockRock/actions/workflows/ci.yml/badge.svgields.io/badge/license-MITimg.shields.io/badge/Rustion-Core** è il cuore pulsante di BlockRock, l’orchestratore di Hyperion: una piattaforma per la gestione di territori fisici e digitali in orbita.
-Scritto in Rust, integra una rete P2P con libp2p, consenso Proof of Authority (PoA), API REST/gRPC, metriche Prometheus e connessione al Nile Testnet di TRON tramite TronGrid per verificare i saldi TRX.
+Nodo non si connette: verifica peer e porte sul firewall.
 
-🚀 Ruolo in Hyperion
-Rete P2P: Connessioni sicure tramite libp2p (v0.53.0)
+Crash su startup: controlla file di configurazione e permessi di scrittura.
+
+# Zion-Core: Orchestratore di Hyperion
+zion-core è l’orchestratore di BlockRock Hyperion: gestisce territori fisici e digitali in orbita, integrando P2P, PoA, REST/gRPC, metriche Prometheus e connessione a TronGrid (Nile Testnet) per saldi TRX.
+
+Funzionalità chiave
+
+Rete P2P: libp2p (v0.53.0)
 
 API REST: /blocks, /balances, /tron_balance, /health, /modules
 
-gRPC: Servizio TransactionService per comunicazioni ad alte prestazioni
+gRPC: servizio TransactionService
 
-Metriche: Integrazione con Prometheus
+Prometheus: metriche
 
-TronGrid: Connessione al Nile Testnet per verificare i saldi TRX
+TronGrid: verifica saldi TRX
 
-🛠️ Prerequisiti
+Installazione
+
+Prerequisiti
+
 Rust (nightly): rustup install nightly
 
-Cargo: Usa cargo +nightly
+Cargo: usa cargo +nightly
 
 Node.js (opzionale, per frontend): >= 16.x
 
-Android NDK (opzionale, per moduli Android): r26b
+Android NDK (opzionale): r26b
 
-Chiave TronGrid: [Richiedi qui](https://www.trongrid.io/)
+Chiave TronGrid: https://www.trongrid.io/
 
 Docker (opzionale): >= 20.x
 
-grpcurl: Per testare gRPC
+grpcurl: per test gRPC
 
 Python 3 e base58: pip install base58 in ambiente virtuale
 
-⚡ Installazione Rapida
-Clona il repository:
+Setup rapido
 
-bash
-git clone git@github.com:BlockRockAdmin/BlockRock.git
+Clona il repository
+git clone [git@github.com](mailto:git@github.com):BlockRockAdmin/BlockRock.git
 cd BlockRock/zion-core
-Configura ambiente Python (per conversione indirizzi TRON):
 
-bash
+Configura ambiente Python (conversione indirizzi TRON)
 cd ~/Documents/BlockRock
 python3 -m venv venv
 source venv/bin/activate
 pip install base58
-Configura variabili d’ambiente:
 
+Configura variabili d’ambiente
 Crea .env nella root del progetto:
-
-text
 TRONGRIDAPIKEY=la_tua_api_key
 TRON_ADDRESS=il_tuo_indirizzo_tron
-Ottieni una chiave API su [TronGrid Dashboard](https://www.trongrid.io/dashboard)
 
-Crea indirizzo TRON su [NileEX](https://nileex.io/) o [TronLink](https://www.tronlink.org/)
-
-Richiedi TRX di test dal [faucet](https://nileex.io/faucet)
+Ottieni una chiave API su TronGrid Dashboard, crea un indirizzo TRON su NileEX o TronLink, richiedi TRX di test dal faucet.
 
 Carica le variabili:
-
-bash
 source ~/Documents/BlockRock/.env
-Script di avvio (run_node.sh):
 
-bash
-nano ~/Documents/BlockRock/run_node.sh
-bash
+Script di avvio (opzionale)
+Crea run_node.sh:
 #!/bin/bash
 set -e
 ENV_FILE=~/Documents/BlockRock/.env
 if [ ! -f "$ENV_FILE" ]; then
-    echo "Error: .env file not found at $ENV_FILE"
-    exit 1
+echo "Error: .env file not found at $ENV_FILE"
+exit 1
 fi
 set -a
 source "$ENV_FILE"
@@ -155,132 +141,95 @@ echo "TRONGRIDAPIKEY=$TRONGRIDAPIKEY"
 echo "TRON_ADDRESS=$TRON_ADDRESS"
 cd ~/Documents/BlockRock/zion-core
 cargo +nightly run --release --bin node
-bash
+
+Rendi eseguibile:
 chmod +x ~/Documents/BlockRock/run_node.sh
 ~/Documents/BlockRock/run_node.sh
+
 Compila manualmente (opzionale):
-
-bash
 cargo +nightly build --release --bin node
-🧪 Test e API
-API REST:
 
-bash
+Test e API
+
+API REST:
 curl http://localhost:8000/health
 curl http://localhost:8000/blocks
 curl http://localhost:8000/balances
 curl http://localhost:8000/tron_balance
 curl http://localhost:8000/modules
+
 Output attesi:
-
 /health: OK
-
 /blocks: [] o lista di blocchi JSON
-
 /balances: [] o lista (indirizzo, saldo)
-
-/tron_balance: Saldo TRX (es. 4000.0)
-
+/tron_balance: saldo TRX (es. 4000.0)
 /modules: YAML dei moduli
 
 gRPC:
-
-bash
 grpcurl -plaintext -d '{"id": "test"}' localhost:50051 blockrock.TransactionService/GetTransaction
-TronGrid (test diretto):
 
-bash
+TronGrid (test diretto):
 source ~/Documents/BlockRock/.env
 curl -H "TRON-PRO-API-KEY: $TRONGRIDAPIKEY" -X POST "https://nile.trongrid.io/wallet/getaccount" -d '{"address": "'$TRON_ADDRESS'", "visible": true}'
-Conversione indirizzo TRON:
 
-bash
+Conversione indirizzo TRON:
 source ~/Documents/BlockRock/venv/bin/activate
 python -c "import base58; print('0x' + base58.b58decode('$TRON_ADDRESS')[1:-4].hex())"
-Dashboard Web:
 
+Dashboard Web:
 Apri nel browser: http://localhost:8000/static/index.html
 
-🧩 Struttura del Progetto
-text
+Struttura del Progetto
+
 zion-core/
 ├── Cargo.toml
 ├── build.rs
 ├── modules/
-│   └── blockchain/
-│       └── modules.yaml
+│ └── blockchain/
+│ └── modules.yaml
 ├── proto/
-│   └── zion.proto
+│ └── zion.proto
 ├── src/
-│   ├── api/
-│   │   ├── mod.rs
-│   │   ├── rest.rs
-│   │   ├── grpc.rs
-│   │   └── prometheus.rs
-│   ├── bin/
-│   │   └── node.rs
-│   ├── config.rs
-│   ├── network/
-│   │   └── p2p.rs
-│   └── main.rs
+│ ├── api/
+│ │ ├── mod.rs
+│ │ ├── rest.rs
+│ │ ├── grpc.rs
+│ │ └── prometheus.rs
+│ ├── bin/
+│ │ └── node.rs
+│ ├── config.rs
+│ ├── network/
+│ │ └── p2p.rs
+│ └── main.rs
 ├── static/
-│   └── index.html
-🩺 Troubleshooting
-Errore “TRONGRIDAPIKEY environment variable not set”
+│ └── index.html
 
-Verifica che .env sia presente e caricato.
+Troubleshooting
 
-Controlla permessi: chmod 644 ~/Documents/BlockRock/.env
+TRONGRIDAPIKEY non impostata: verifica .env e permessi (chmod 644), esporta manualmente se necessario.
 
-Converti in formato Unix se necessario: dos2unix ~/Documents/BlockRock/.env
+Saldo TRON 0.0 o errore: verifica indirizzo su TronScan, controlla risposta TronGrid.
 
-Esporta manualmente:
+Address already in use: trova processo (lsof -i :8000), termina (kill -9 <PID>).
 
-bash
-export TRONGRIDAPIKEY=la_tua_api_key
-export TRON_ADDRESS=il_tuo_indirizzo_tron
-Saldo TRON 0.0 o errore su /tron_balance
+404 su /modules: crea modules/blockchain/modules.yaml.
 
-Verifica la validità dell’indirizzo su [TronScan](https://nile.tronscan.org/)
+ModuleNotFoundError: No module named 'base58': attiva ambiente virtuale, installa base58.
 
-Debugga la risposta TronGrid (vedi sopra)
+static non trovato: crea zion-core/static/index.html.
 
-Errore “Address already in use”
-
-Trova il processo: lsof -i :8000 oppure lsof -i :50051
-
-Termina: kill -9 <PID>
-
-Errore 404 su /modules
-
-Crea: mkdir -p modules/blockchain && touch modules/blockchain/modules.yaml
-
-Errore “ModuleNotFoundError: No module named 'base58'”
-
-Attiva l’ambiente virtuale e installa: pip install base58
-
-Errore “static non trovato”
-
-Crea: zion-core/static/index.html
-
-Build fallita su Rocket/libp2p/reqwest
-
-Aggiorna Rust: rustup update nightly
-
-Verifica versioni in Cargo.toml:
-
-text
+Build fallita Rocket/libp2p/reqwest: aggiorna Rust, controlla versioni in Cargo.toml:
 [dependencies]
 libp2p = "0.53.0"
 rocket = "0.5.1"
 reqwest = { version = "0.11", features = ["json"] }
 serde_json = "1.0"
-📊 Script di Riepilogo
-Per generare un riepilogo dello stato del progetto:
 
-bash
+Script di Riepilogo
+
+Per generare un riepilogo dello stato:
 nano ~/Documents/BlockRock/summary.sh
-bash
+
 #!/bin/bash
 echo "BlockRock Project Summary"
 echo "------------------------"
@@ -300,20 +249,23 @@ curl -s http://localhost:8000/balances || echo "Failed to get balances"
 echo "Modules:"
 curl -s http://localhost:8000/modules || echo "Failed to get modules"
 echo "------------------------"
-bash
+
 chmod +x ~/Documents/BlockRock/summary.sh
 ~/Documents/BlockRock/summary.sh
-🤝 Contribuire
-Consulta il file CONTRIBUTING.md nella directory principale per le linee guida.
-Licenza: MIT (vedi LICENSE.md).
 
-📬 Contatti & Community
+Contribuire
+
+Consulta il file CONTRIBUTING.md nella directory principale per le linee guida.
+Licenza: MIT (LICENSE.md).
+
+Contatti & Community
+
 Email: [team@blockrock.dev](mailto:team@blockrock.dev)
 
-Sito: https://blockrock.dev/
+Sito: blockrock.dev
 
-[GitHub Issues](https://github.com/BlockRockAdmin/BlockRock/issues)
+GitHub Issues: https://github.com/BlockRockAdmin/BlockRock/issues
 
-[GitHub Sponsors](https://github.com/sponsors/BlockRockAdmin)
+GitHub Sponsors: https://github.com/sponsors/BlockRockAdmin
 
-"La fenice di Zion-Core orchestra la sinfonia di Hyperion, brandendo Excalibur per conquistare territori orbitali!"
+La fenice di Zion-Core orchestra la sinfonia di Hyperion, brandendo Excalibur per conquistare territori orbitali!
