@@ -1,5 +1,4 @@
-# blockrock-core – Blockchain P2P Rust Module
-
+# Blockrock-Core
 blockrock-core è il cuore blockchain del progetto BlockRock: un nodo peer-to-peer scritto in Rust, progettato per essere leggero, sicuro e facilmente estendibile. Gestisce la validazione delle transazioni, il consenso Proof of Authority (PoA), la memorizzazione decentralizzata e l’interazione con altri moduli tramite API.
 
 ---
