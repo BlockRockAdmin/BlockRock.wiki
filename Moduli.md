@@ -1,72 +1,65 @@
-# BlockRock-Core
+# blockrock-core
+
 blockrock-core è il cuore blockchain del progetto BlockRock: un nodo peer-to-peer scritto in Rust, leggero, sicuro ed estendibile. Gestisce la validazione delle transazioni, il consenso Proof of Authority (PoA), la memorizzazione decentralizzata e l’interazione con altri moduli tramite API.
 
-Funzionalità principali
+## Funzionalità principali
 
-Blockchain P2P: ogni istanza è un nodo della rete distribuita.
+- **Blockchain P2P:** ogni istanza è un nodo della rete distribuita.
+- **Consenso Proof of Authority (PoA):** validazione rapida e sicura delle transazioni.
+- **Storage decentralizzato:** dati e blocchi gestiti localmente, sincronizzati tra nodi.
+- **Hashing SHA-256:** sicurezza crittografica per blocchi e transazioni.
+- **API REST:** endpoint per interagire con la blockchain (es. zion-core, dashboard Nexus).
+- **Estendibilità:** pronto per cross-chain, smart contract, bridge Tron.
 
-Consenso Proof of Authority (PoA): validazione rapida e sicura delle transazioni.
+## Installazione
 
-Storage decentralizzato: dati e blocchi gestiti localmente, sincronizzati tra nodi.
+### Prerequisiti
 
-Hashing SHA-256: sicurezza crittografica per blocchi e transazioni.
+- Rust 1.76+ (https://rustup.rs/)
+- Linux, macOS o Windows (consigliato Linux/Debian 12+)
+- (Opzionale) Docker per esecuzione containerizzata
 
-API REST: endpoint per interagire con la blockchain (es. zion-core, dashboard Nexus).
+### Setup rapido
 
-Estendibilità: pronto per cross-chain, smart contract, bridge Tron.
-
-Installazione
-
-Prerequisiti
-
-Rust 1.76+ (https://rustup.rs/)
-
-Linux, macOS o Windows (consigliato Linux/Debian 12+)
-
-(Opzionale) Docker per esecuzione containerizzata
-
-Setup rapido
-
-Clona il repository principale BlockRock
+1. Clona il repository principale BlockRock:
+```
 git clone https://github.com/BlockRockAdmin/BlockRock.git
 cd BlockRock/blockrock-core
+```
 
-Compila il nodo blockchain
+2. Compila il nodo blockchain:
+```
 cargo build --release
+```
 
-Avvia il nodo
+3. Avvia il nodo:
+```
 cargo run --release
-
+```
 Il nodo si connetterà automaticamente alla rete P2P locale (o testnet, se configurata).
 
-Configurazione
+## Configurazione
 
-Tutte le impostazioni (porta, storage, chiavi, peer) sono configurabili tramite config.yaml o variabili d’ambiente.
-
-Esempio per la chiave TronGrid (se usata in bridge):
+- Tutte le impostazioni (porta, storage, chiavi, peer) sono configurabili tramite `config.yaml` o variabili d’ambiente.
+- Esempio per la chiave TronGrid (se usata in bridge):
+```
 export TRONGRIDAPIKEY=la_tua_api_key
+```
+## API & Interfacce
+```
+- **REST API** (porta configurabile, default 8000):
+- `/blocks` – Elenco dei blocchi
+- `/balances` – Saldi degli indirizzi
+- `/transaction` – Invia una nuova transazione
+- `/status` – Stato del nodo
+```
+- **gRPC:** endpoint avanzati (vedi README di zion-core).
+```
+## Troubleshooting
 
-API & Interfacce
-
-REST API (porta configurabile, default 8000):
-
-/blocks – Elenco dei blocchi
-
-/balances – Saldi degli indirizzi
-
-/transaction – Invia una nuova transazione
-
-/status – Stato del nodo
-
-gRPC: endpoint avanzati (vedi README di zion-core).
-
-Troubleshooting
-
-Errore di build Rocket/libp2p: usa Rust 1.76+ e versioni corrette in Cargo.toml.
-
-Nodo non si connette: verifica peer e porte sul firewall.
-
-Crash su startup: controlla file di configurazione e permessi di scrittura.
+- **Errore di build Rocket/libp2p:** usa Rust 1.76+ e versioni corrette in `Cargo.toml`.
+- **Nodo non si connette:** verifica peer e porte sul firewall.
+- **Crash su startup:** controlla file di configurazione e permessi di scrittura.
 
 # Zion-Core: Orchestratore di Hyperion
 zion-core è l’orchestratore di BlockRock Hyperion: gestisce territori fisici e digitali in orbita, integrando P2P, PoA, REST/gRPC, metriche Prometheus e connessione a TronGrid (Nile Testnet) per saldi TRX.
