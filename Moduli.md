@@ -46,13 +46,13 @@ Il nodo si connetterà automaticamente alla rete P2P locale (o testnet, se confi
 export TRONGRIDAPIKEY=la_tua_api_key
 ```
 ## API & Interfacce
-```
+
 - **REST API** (porta configurabile, default 8000):
+```
 - `/blocks` – Elenco dei blocchi
 - `/balances` – Saldi degli indirizzi
 - `/transaction` – Invia una nuova transazione
 - `/status` – Stato del nodo
-```
 - **gRPC:** endpoint avanzati (vedi README di zion-core).
 ```
 ## Troubleshooting
