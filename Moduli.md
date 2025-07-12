@@ -1,3 +1,80 @@
+# blockrock-core – Blockchain P2P Rust Module
+
+blockrock-core è il cuore blockchain del progetto BlockRock: un nodo peer-to-peer scritto in Rust, progettato per essere leggero, sicuro e facilmente estendibile. Gestisce la validazione delle transazioni, il consenso Proof of Authority (PoA), la memorizzazione decentralizzata e l’interazione con altri moduli tramite API.
+
+---
+
+## 🚀 Funzionalità principali
+
+- **Blockchain P2P**: ogni istanza è un nodo della rete distribuita.
+- **Consenso Proof of Authority (PoA)**: validazione rapida e sicura delle transazioni.
+- **Storage decentralizzato**: dati e blocchi gestiti localmente, sincronizzati tra nodi.
+- **Hashing SHA-256**: sicurezza crittografica per blocchi e transazioni.
+- **API REST**: endpoint per interagire con la blockchain da altri moduli (es. zion-core, dashboard Nexus).
+- **Estendibilità**: progettato per integrazione cross-chain e nuove funzionalità (es. smart contract, bridge Tron).
+
+---
+
+## 📝 Installazione
+
+### Prerequisiti
+
+- [Rust 1.76+](https://rustup.rs/)
+- Sistema operativo: Linux, macOS, Windows (consigliato Linux/Debian 12+)
+- (Opzionale) Docker, per esecuzione containerizzata
+
+### Setup rapido
+
+1. **Clona il repository principale BlockRock**  
+   (o solo la cartella `blockrock-core` se preferisci lavorare standalone)
+git clone https://github.com/BlockRockAdmin/BlockRock.git
+cd BlockRock/blockrock-core
+
+text
+
+2. **Compila il nodo blockchain**
+cargo build --release
+
+text
+
+3. **Avvia il nodo**
+cargo run --release
+
+text
+Il nodo si connetterà automaticamente alla rete P2P locale (o testnet, se configurata).
+
+---
+
+## ⚙️ Configurazione
+
+- Tutte le impostazioni principali (porta, path storage, chiavi, peer) sono configurabili tramite file `config.yaml` o variabili d’ambiente.
+- Esempio di variabile d’ambiente per la chiave TronGrid (se usata in bridge):
+export TRONGRIDAPIKEY=la_tua_api_key
+
+text
+
+---
+
+## 📡 API & Interfacce
+
+- **REST API** (porta configurabile, default 8000):
+- `/blocks` – Elenco dei blocchi
+- `/balances` – Saldi degli indirizzi
+- `/transaction` – Invia una nuova transazione
+- `/status` – Stato del nodo
+
+- **gRPC**: endpoint disponibili per integrazione avanzata (vedi README di zion-core).
+
+---
+
+## 🛠️ Troubleshooting
+
+- **Errore di build su Rocket/libp2p**: assicurati di usare Rust 1.76+ e le versioni indicate in `Cargo.toml`.
+- **Nodo non si connette**: verifica la configurazione dei peer e che le porte siano aperte sul firewall.
+- **Crash su startup**: controlla la presenza del file di configurazione e dei permessi di scrittura nella directory di storage.
+
+---
+
 # Zion-Core: Orchestratore di BlockRock Hyperion
 ![Build Status](https://github.com/BlockRockAdmin/BlockRock/actions/workflows/ci.yml/badge.svgields.io/badge/license-MITimg.shields.io/badge/Rustion-Core** è il cuore pulsante di BlockRock, l’orchestratore di Hyperion: una piattaforma per la gestione di territori fisici e digitali in orbita.
 Scritto in Rust, integra una rete P2P con libp2p, consenso Proof of Authority (PoA), API REST/gRPC, metriche Prometheus e connessione al Nile Testnet di TRON tramite TronGrid per verificare i saldi TRX.
